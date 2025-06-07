@@ -8,7 +8,7 @@
 - Read the documentation for the Grafana plugins in depth to understand the use cases for each plugin.
 - Successfully set up the data source plugin development environment.
 - Created the configuration UI for the API URL and authentication credentials, following the OAuth2 scheme.
-- Successfully tested authentication on a local istSOS4 server and retrieved some entities.
+- Successfully tested authentication on istSOS4 server and retrieved some entities.
 
 ![Screenshot from 2025-06-07 23-28-54](https://github.com/user-attachments/assets/cc2d69ac-425c-4000-bc62-296122b948c1)
 
