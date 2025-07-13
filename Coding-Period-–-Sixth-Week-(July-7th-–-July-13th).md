@@ -18,7 +18,7 @@
 ## Plans for Next Week (July 14th – July 20th)
 
 - Continue refining and testing the Spatial filters.  
-- Add filtering support for Sensors and Observed Areas under Things to improve Datastream selection.  
+- Add filtering support for Sensors, Observed Areas and Things to enhance Datastream selection.  
 - Begin adding Variables support to the plugin.
 ---
 
