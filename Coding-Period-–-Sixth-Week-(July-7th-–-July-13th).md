@@ -19,7 +19,7 @@
 
 - Continue refining and testing the Spatial filters.  
 - Add filtering support for Sensors and Observed Areas under Things to improve Datastream selection.  
-- Begin adding Variables support to the plugin for enhanced dynamic querying.
+- Begin adding Variables support to the plugin.
 ---
 
 ## Blockers
