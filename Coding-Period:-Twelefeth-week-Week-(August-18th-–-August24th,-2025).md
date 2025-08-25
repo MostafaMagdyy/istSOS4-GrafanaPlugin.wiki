@@ -16,6 +16,7 @@
 
 - Add **documentation**.  
 - Keep refining the plugin based on **mentor feedback**.  
+- Finalize **plugin shipment via Docker**.  
 
 ---
 
